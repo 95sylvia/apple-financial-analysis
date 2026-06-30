@@ -22,9 +22,9 @@ Python | Pandas | Matplotlib | Excel Data Processing | Financial Quantitative An
 ### Step 1 Install Dependencies
 ```bash
 pip install pandas matplotlib openpyxl
-'''
+```
 
 ### Step 2 Execute Analysis Script
 ```bash
 python apple_analysis.py
-'''
+```
