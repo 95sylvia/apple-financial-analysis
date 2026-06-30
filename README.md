@@ -7,10 +7,10 @@ Python | Pandas | Matplotlib | Excel Data Processing | Financial Quantitative An
 
 ## Visualization Output Charts
 ### 1. Revenue & Net Profit Trend Chart
-![Revenue & Net Profit Chart](./image/chart2_revenue.png)
+![Revenue & Net Profit Chart](./chart2_revenue.png)
 
 ### 2. Gross Margin & ROE Profitability Comparison
-![Gross Margin & ROE Chart](./image/chart1_profit.png)
+![Gross Margin & ROE Chart](./chart1_profit.png)
 
 ## Core Project Functions
 1. Automatically read structured Excel financial tables, auto identify year columns without hard-coded date strings
